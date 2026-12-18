@@ -1,0 +1,6 @@
+{
+  "name": "Reality Engine — Scientific World Simulator",
+  "description": "Modular browser-based 3D scientific simulation platform combining Rapier3D rigid-body mechanics, symplectic Verlet N-body gravity, molecular gas kinetics, and live SI conservation telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
